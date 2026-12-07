@@ -1,6 +1,6 @@
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 06-12-2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -11,32 +11,34 @@
 ### ●	 System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-### Step 1.:- Duplicate all the geometric features for the given object using vernier caliper, measuring tapes or any instruments provided
-### Step 2.:- Design the geometric features in 3D using auto desk fusion 360.
-### Step 3.:- Save the file and export as .stl
-### Step 4.:- Check all Electrical connections in the 3D printer.
-### Step 5.:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option.
-### Step 6.:- Select the Pan option and select the extruder (left or right) for printing the design.
-### Step 7.:- Select the Move option for design print position in build tack plate and then after select the Rotate option for rotating the design easily printed and used low print material.
-### Step 8.:- select the Scale option for design scale according to build tack plate area and then
-### after click the start option and select printing option standard as shown in below figure.
-### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
-  ###   ●	Switch on the 3d printer.
-  ###   ●	Place your Pen drive in USB.
-  ###   ●	Clean your surface bed plate.
-  ###   ●	Load your filament into the required extruder as per the requirement.
-  ###   ●	Wait until the nozzle & bed plate comes into the required temperature.
-  ###   ●	Close the doors of the 3d printer.
-  ###   ●	Open the file from the USB storage and select the Print option.
-
-## Input:
+ Steps
+1.:- Open Autodesk Fusion 360 and create a new design.
+2. Select the XY Plane and create a new sketch.
+3. Select the Rectangle tool and draw a rectangle to form the base of the component.
+4. Apply the required dimensions using the Sketch Dimension (D) tool.
+5. Finish the sketch and select Extrude (E) to give thickness to the rectangular base.
+6. Select the top surface of the base and create a new sketch.
+7. Draw the required rectangular profiles on both sides of the top surface, leaving a
+raised central portion.
+8. Use the Extrude command with the Cut operation to create the two recessed portions
+on the top surface.
+9. Select the front vertical face of the component and create a new sketch.
+10. Draw two rectangular profiles at the required positions to form the front openings.
+11. Finish the sketch and use Extrude → Cut to create the two rectangular slots.
+12. Select the required top regions and create additional sketches to form the raised
+portions.
+13. Use the Extrude command with the Join operation to give the raised portions the
+required height.
+14. Adjust the dimensions and positions of all features to match the given model.
+15. Apply suitable appearance and material to the component.
+16. Finally, use the Orbit and Zoom tools to inspect the completed 3D model from
+different angles
 
 ### Output:
 
 
-### Name:
-### Register Number:
+### Name:Dharsika.R
+### Register Number:26017563
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
